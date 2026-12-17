@@ -25,3 +25,11 @@ Every field of at least 2,000 m² that the Fields of The World model found in 20
 - Columns: `field` (1 to 258, north to south), `area_m2`, `confidence` (the model's mean confidence).
 - Source: `2025_N20E076.parquet` in [ftw/global-field-boundaries](https://source.coop/ftw/global-field-boundaries) on Source Cooperative, the Fields of The World global field boundary map for 2024 and 2025.
 - License: CC-BY-4.0.
+
+## railways-far.pmtiles
+
+The railways of the whole world for maps zoomed out (zoom 0 to 7), drawn by the lesson until Overture's own railways take over at zoom 8.
+
+- One layer, `railways`, with columns `rank` (Natural Earth's scalerank), `electric` and `tracks`. Each line first appears at zoom `rank - 4`, simplified to about half a pixel at each zoom.
+- Source: `ne_10m_railroads.geojson` in [nvkelso/natural-earth-vector](https://github.com/nvkelso/natural-earth-vector), Natural Earth's 1:10m railroads.
+- License: public domain (Natural Earth).
