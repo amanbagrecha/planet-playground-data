@@ -4,7 +4,7 @@ The lesson and the seven Fused Render apps used in "Mapping the world with geosp
 
 | App | What it does | Author | Get it |
 |---|---|---|---|
-| Planet Playground | The lesson itself: one public map file per step on a globe, then a small NDVI project on ten farms | Aman Bagrecha | [planet-playground.fused](planet-playground.fused) · [talk page](https://amanbagrecha.com/presentations/mapping_the_world_2026/) |
+| Planet Playground | The lesson itself: Dimple Jain's interactive D3 demos (projections, grids, satellites), then one public map file per step on a globe, then a small NDVI project on ten farms | Aman Bagrecha, Dimple Jain | [planet-playground.fused](planet-playground.fused) · [talk page](https://amanbagrecha.com/presentations/mapping_the_world_2026/) |
 | Overpass | Watch Sentinel-2 and Landsat fly over a live globe and see when the next pass covers a place | Aman Bagrecha | [Community](https://udf.ai/fc_public/fused_app_marketplace/fused_app_listing.html?slug=overpass-39d3996b) · [overpass.fused](overpass.fused) |
 | Sat Desk | Sentinel-2 images for reporters: a map, a timeline and the picture of any day | Aman Bagrecha | [Community](https://udf.ai/fc_public/fused_app_marketplace/fused_app_listing.html?slug=sat-desk-e2311bf3) · [sat-desk.fused](sat-desk.fused) |
 | Terrain Glow | Shaded-relief pictures and 3D clips of mountains, volcanoes and canyons | Aman Bagrecha | [Community](https://udf.ai/fc_public/fused_app_marketplace/fused_app_listing.html?slug=terrain-glow-afaf33f6) · [terrain-glow.fused](terrain-glow.fused) |
