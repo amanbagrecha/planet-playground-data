@@ -33,3 +33,7 @@ The railways of the whole world for maps zoomed out (zoom 0 to 7), drawn by the 
 - One layer, `railways`, with columns `rank` (Natural Earth's scalerank), `electric` and `tracks`. Each line first appears at zoom `rank - 4`, simplified to about half a pixel at each zoom.
 - Source: `ne_10m_railroads.geojson` in [nvkelso/natural-earth-vector](https://github.com/nvkelso/natural-earth-vector), Natural Earth's 1:10m railroads.
 - License: public domain (Natural Earth).
+
+## apps/
+
+The seven Fused Render apps of the RVCE session as `.fused` files, with who made each one. See [apps/README.md](apps/README.md).
