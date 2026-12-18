@@ -36,4 +36,4 @@ The railways of the whole world for maps zoomed out (zoom 0 to 7), drawn by the 
 
 ## apps/
 
-The seven Fused Render apps of the RVCE session as `.fused` files, with who made each one. See [apps/README.md](apps/README.md).
+Planet Playground, the lesson itself, and the seven Fused Render apps of the RVCE session as `.fused` files, with who made each one. See [apps/README.md](apps/README.md).

@@ -1,9 +1,10 @@
 # Apps for the RVCE session
 
-Seven Fused Render apps used in "Mapping the world with geospatial data". Download a `.fused` file and open it in Fused Render: it shows the app and an Install button. Three of them are also in the Fused community app store, which keeps them up to date.
+The lesson and the seven Fused Render apps used in "Mapping the world with geospatial data". Download a `.fused` file and open it in Fused Render: it shows the app and an Install button. Three of them are also in the Fused community app store, which keeps them up to date.
 
 | App | What it does | Author | Get it |
 |---|---|---|---|
+| Planet Playground | The lesson itself: one public map file per step on a globe, then a small NDVI project on ten farms | Aman Bagrecha | [planet-playground.fused](planet-playground.fused) · [talk page](https://amanbagrecha.com/presentations/mapping_the_world_2026/) |
 | Overpass | Watch Sentinel-2 and Landsat fly over a live globe and see when the next pass covers a place | Aman Bagrecha | [Community](https://udf.ai/fc_public/fused_app_marketplace/fused_app_listing.html?slug=overpass-39d3996b) · [overpass.fused](overpass.fused) |
 | Sat Desk | Sentinel-2 images for reporters: a map, a timeline and the picture of any day | Aman Bagrecha | [Community](https://udf.ai/fc_public/fused_app_marketplace/fused_app_listing.html?slug=sat-desk-e2311bf3) · [sat-desk.fused](sat-desk.fused) |
 | Terrain Glow | Shaded-relief pictures and 3D clips of mountains, volcanoes and canyons | Aman Bagrecha | [Community](https://udf.ai/fc_public/fused_app_marketplace/fused_app_listing.html?slug=terrain-glow-afaf33f6) · [terrain-glow.fused](terrain-glow.fused) |
